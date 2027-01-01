@@ -32,7 +32,8 @@ jobs:
           command: deploy --env staging
       - name: Smoke check staging site
         run: |
-          curl -fsS --retry 5 --retry-delay 5 --max-time 20 "https://grandlinedle-staging.adityakaz.workers.dev/" > /dev/null
+          # Cloudflare assets can briefly return 404 while a new deploy propagates.
+          curl -fsS --retry 10 --retry-delay 5 --retry-all-errors --max-time 20 "https://grandlinedle-staging.adityakaz.workers.dev/" > /dev/null
           echo "Smoke check passed for staging"
 
   production:
@@ -72,5 +73,6 @@ jobs:
             echo "SITE_URL secret is not configured"
             exit 1
           fi
-          curl -fsS --retry 5 --retry-delay 5 --max-time 20 "$SITE_URL/" > /dev/null
+          # Cloudflare assets can briefly return 404 while a new deploy propagates.
+          curl -fsS --retry 10 --retry-delay 5 --retry-all-errors --max-time 20 "$SITE_URL/" > /dev/null
           echo "Smoke check passed for $SITE_URL"
