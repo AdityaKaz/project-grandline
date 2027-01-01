@@ -1,0 +1,21 @@
+# Hand-written docs and prompt assets keep their own line breaks
+docs/
+AGENTS.md
+README.md
+.opencode/
+practice/
+CHANGELOG.md
+CONTRIBUTING.md
+SECURITY.md
+LICENSE
+THIRD_PARTY_NOTICES.md
+
+# Generated / vendored
+dist/
+coverage/
+playwright-report/
+test-results/
+blob-report/
+.lighthouseci/
+public/data/
+package-lock.json

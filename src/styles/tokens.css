@@ -1,0 +1,32 @@
+/*
+ * Design tokens — single source of truth for colours, fonts and states.
+ * Starting values from docs/04-design-brief.md §2; contrast is audited in M5.
+ */
+:root {
+  /* Surfaces & text */
+  --parchment: #f3e7cf;
+  --parchment-light: #fbf4e4;
+  --ink: #1f2430;
+  --ink-muted: #566072;
+
+  /* Brand */
+  --ocean: #123a5c;
+  --ocean-deep: #0c2942;
+  --gold: #d9a521;
+  --gold-deep: #8a6200;
+  --crimson: #a62b23;
+
+  /* Tile states (used from M3) */
+  --tile-exact: #1e6b4f;
+  --tile-partial: #9a5b00;
+  --tile-none: #5a6472;
+  --tile-unknown: transparent;
+
+  /* Focus */
+  --focus: #0b63ce;
+
+  /* Typography */
+  --font-display-family: 'Pirata One', 'Cinzel', Georgia, serif;
+  --font-heading-family: 'Cinzel', Georgia, 'Times New Roman', serif;
+  --font-body-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
