@@ -33,7 +33,7 @@ Requires **Node.js 26 LTS** (see `.nvmrc`) and npm.
 ```bash
 npm ci
 npm run dev            # local dev server at http://localhost:5173
-npm run verify         # format:check -> lint -> typecheck -> test -> build -> size
+npm run verify         # format:check -> lint -> typecheck -> test -> validate:data -> build -> size
 npm run test:e2e       # Playwright + axe (first run: npx playwright install chromium)
 ```
 
@@ -46,6 +46,8 @@ npm run test:e2e       # Playwright + axe (first run: npx playwright install chr
 | `verify` | The single local gate — mirrors CI's `verify` job |
 | `test` / `test:coverage` | Vitest unit & component tests / coverage |
 | `test:e2e` | Playwright end-to-end + axe accessibility checks |
+| `validate:data` | Validates source YAML data and editorial invariants |
+| `build-data` | Generates compact per-range JSON in `public/data/` (also runs in `build`) |
 | `lint` / `format` | ESLint 10 / Prettier 3 |
 | `size` | Bundle-size budgets (`size-limit`) |
 | `lighthouse` | Lighthouse CI assertions (`.lighthouserc.json`) |

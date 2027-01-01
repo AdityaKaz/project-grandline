@@ -1,0 +1,26 @@
+id: broken-example
+name: Broken Example
+aliases:
+  - Broken
+tier: standard
+debut:
+  chapter: 1
+  arc: romance-dawn
+  range: east-blue
+facts:
+  base:
+    gender: robot
+    affiliations: []
+    devilFruits: []
+    haki: []
+    bounty: 0
+    heightCm: null
+    origin:
+      region: east-blue
+      place: Foosha Village
+    status: alive
+  changes: []
+portraits: []
+sources:
+  - Fixture
+checkedAt: 2026-12-31
