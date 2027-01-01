@@ -1,0 +1,31 @@
+id: invalid-timeline
+name: Invalid Timeline
+aliases:
+  - Timeline
+tier: standard
+debut:
+  chapter: 1
+  arc: romance-dawn
+  range: east-blue
+facts:
+  base:
+    gender: male
+    affiliations:
+      - id: straw-hat-pirates
+        primary: true
+    devilFruits: []
+    haki: []
+    bounty: 0
+    heightCm: 170
+    origin:
+      region: east-blue
+      place: Foosha Village
+    status: alive
+  changes:
+    - from: east-blue
+      set:
+        bounty: 100
+portraits: []
+sources:
+  - Fixture
+checkedAt: 2026-12-31

@@ -1,0 +1,81 @@
+- id: east-blue
+  displayName: East Blue
+  chapterFrom: 1
+  chapterTo: 100
+  episodeFrom: 1
+  episodeTo: 53
+  animeComplete: true
+  spoilerWarning: false
+  blurb: 'The beginning of the journey: East Blue and the first crew members.'
+- id: arabasta-skypiea
+  displayName: Arabasta + Sky Island
+  chapterFrom: 101
+  chapterTo: 302
+  episodeFrom: 62
+  episodeTo: 195
+  animeComplete: true
+  spoilerWarning: false
+  blurb: 'Arabasta and the Sky Islands, up to the end of Skypiea.'
+- id: water7-thriller
+  displayName: Water 7 + Thriller Bark
+  chapterFrom: 303
+  chapterTo: 489
+  episodeFrom: 207
+  episodeTo: 381
+  animeComplete: true
+  spoilerWarning: false
+  blurb: 'Water 7, Enies Lobby and Thriller Bark.'
+- id: summit-war
+  displayName: Summit War
+  chapterFrom: 490
+  chapterTo: 597
+  episodeFrom: 385
+  episodeTo: 516
+  animeComplete: true
+  spoilerWarning: false
+  blurb: 'Sabaody to Marineford and the aftermath of the war.'
+- id: fishman-dressrosa
+  displayName: Fish-Man Island + Dressrosa
+  chapterFrom: 598
+  chapterTo: 801
+  episodeFrom: 517
+  episodeTo: 746
+  animeComplete: true
+  spoilerWarning: false
+  blurb: 'Fish-Man Island, Punk Hazard and Dressrosa.'
+- id: zou-wci
+  displayName: Zou + Whole Cake Island + Reverie
+  chapterFrom: 802
+  chapterTo: 908
+  episodeFrom: 751
+  episodeTo: 891
+  animeComplete: true
+  spoilerWarning: false
+  blurb: 'Zou, Whole Cake Island and the Reverie.'
+- id: wano
+  displayName: Wano
+  chapterFrom: 909
+  chapterTo: 1057
+  episodeFrom: 892
+  episodeTo: 1088
+  animeComplete: true
+  spoilerWarning: false
+  blurb: 'Wano Country.'
+- id: egghead
+  displayName: Egghead Island
+  chapterFrom: 1058
+  chapterTo: 1126
+  episodeFrom: 1089
+  episodeTo: 1155
+  animeComplete: true
+  spoilerWarning: false
+  blurb: 'Egghead Island â€” anime-complete through the end of Egghead.'
+- id: elbaph-beyond
+  displayName: Elbaph & Beyond (Manga)
+  chapterFrom: 1127
+  chapterTo: null
+  episodeFrom: 1156
+  episodeTo: null
+  animeComplete: false
+  spoilerWarning: true
+  blurb: 'Elbaph and beyond â€” manga-current chapters; anime spoilers ahead.'

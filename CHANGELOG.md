@@ -8,6 +8,10 @@ versions follow [Semantic Versioning](https://semver.org/).
 
 ### Added
 
+- M2 data tooling: controlled vocabularies (`data-src/`), shared Zod schemas,
+  snapshot resolution in `src/game/snapshot.ts`, `validate:data` and
+  `build-data` scripts, per-range JSON generator with a gzip size budget, and
+  unit/data tests with a corrupted-fixture check.
 - M1 foundation: Vite 8 + React 19 + TypeScript (strict) + Tailwind CSS 4
   scaffold, design tokens, parked home page and 404 page (English copy in
   `src/i18n/en.ts`, WCAG 2.2 AA patterns).

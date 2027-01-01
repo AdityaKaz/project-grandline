@@ -1,0 +1,165 @@
+- id: romance-dawn
+  name: Romance Dawn
+  chapterFrom: 1
+  chapterTo: 7
+  range: east-blue
+- id: orange-town
+  name: Orange Town
+  chapterFrom: 8
+  chapterTo: 21
+  range: east-blue
+- id: syrup-village
+  name: Syrup Village
+  chapterFrom: 22
+  chapterTo: 41
+  range: east-blue
+- id: baratie
+  name: Baratie
+  chapterFrom: 42
+  chapterTo: 68
+  range: east-blue
+- id: arlong-park
+  name: Arlong Park
+  chapterFrom: 69
+  chapterTo: 95
+  range: east-blue
+- id: loguetown
+  name: Loguetown
+  chapterFrom: 96
+  chapterTo: 100
+  range: east-blue
+- id: reverse-mountain
+  name: Reverse Mountain
+  chapterFrom: 101
+  chapterTo: 105
+  range: arabasta-skypiea
+- id: whiskey-peak
+  name: Whiskey Peak
+  chapterFrom: 106
+  chapterTo: 114
+  range: arabasta-skypiea
+- id: little-garden
+  name: Little Garden
+  chapterFrom: 115
+  chapterTo: 129
+  range: arabasta-skypiea
+- id: drum-island
+  name: Drum Island
+  chapterFrom: 130
+  chapterTo: 154
+  range: arabasta-skypiea
+- id: arabasta
+  name: Arabasta
+  chapterFrom: 155
+  chapterTo: 217
+  range: arabasta-skypiea
+- id: jaya
+  name: Jaya
+  chapterFrom: 218
+  chapterTo: 224
+  range: arabasta-skypiea
+- id: skypiea
+  name: Skypiea
+  chapterFrom: 225
+  chapterTo: 302
+  range: arabasta-skypiea
+- id: long-ring-long-land
+  name: Long Ring Long Land
+  chapterFrom: 303
+  chapterTo: 321
+  range: water7-thriller
+- id: water-7
+  name: Water 7
+  chapterFrom: 322
+  chapterTo: 373
+  range: water7-thriller
+- id: enies-lobby
+  name: Enies Lobby
+  chapterFrom: 374
+  chapterTo: 430
+  range: water7-thriller
+- id: post-enies-lobby
+  name: Post-Enies Lobby
+  chapterFrom: 431
+  chapterTo: 441
+  range: water7-thriller
+- id: thriller-bark
+  name: Thriller Bark
+  chapterFrom: 442
+  chapterTo: 489
+  range: water7-thriller
+- id: sabaody-archipelago
+  name: Sabaody Archipelago
+  chapterFrom: 490
+  chapterTo: 513
+  range: summit-war
+- id: amazon-lily
+  name: Amazon Lily
+  chapterFrom: 514
+  chapterTo: 524
+  range: summit-war
+- id: impel-down
+  name: Impel Down
+  chapterFrom: 525
+  chapterTo: 549
+  range: summit-war
+- id: marineford
+  name: Marineford
+  chapterFrom: 550
+  chapterTo: 580
+  range: summit-war
+- id: post-war
+  name: Post-War
+  chapterFrom: 581
+  chapterTo: 597
+  range: summit-war
+- id: return-to-sabaody
+  name: Return to Sabaody
+  chapterFrom: 598
+  chapterTo: 602
+  range: fishman-dressrosa
+- id: fish-man-island
+  name: Fish-Man Island
+  chapterFrom: 603
+  chapterTo: 653
+  range: fishman-dressrosa
+- id: punk-hazard
+  name: Punk Hazard
+  chapterFrom: 654
+  chapterTo: 699
+  range: fishman-dressrosa
+- id: dressrosa
+  name: Dressrosa
+  chapterFrom: 700
+  chapterTo: 801
+  range: fishman-dressrosa
+- id: zou
+  name: Zou
+  chapterFrom: 802
+  chapterTo: 824
+  range: zou-wci
+- id: whole-cake-island
+  name: Whole Cake Island
+  chapterFrom: 825
+  chapterTo: 902
+  range: zou-wci
+- id: reverie
+  name: Reverie
+  chapterFrom: 903
+  chapterTo: 908
+  range: zou-wci
+- id: wano
+  name: Wano Country
+  chapterFrom: 909
+  chapterTo: 1057
+  range: wano
+- id: egghead
+  name: Egghead Island
+  chapterFrom: 1058
+  chapterTo: 1126
+  range: egghead
+- id: elbaph
+  name: Elbaph
+  chapterFrom: 1127
+  chapterTo: null
+  range: elbaph-beyond
